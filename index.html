@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Home - Centro Tecnológico Eduvale // CTE</title>
+        <link rel="icon" type="image/x-icon" href="favicon.ico" />
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="assets/images/favicon-32x32.png"
+        />
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="assets/images/favicon-16x16.png"
+        />
+        <link rel="manifest" href="manifest.json" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Ubuntu:wght@400;500;700&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="assets/styles/normalize.css" />
+        <link rel="stylesheet" href="assets/styles/app.css" />
+        <link
+            rel="stylesheet"
+            href="assets/fontawesome-free-7.2.0-web/css/all.min.css"
+        />
+    </head>
+    <body>
+        <div class="page-loader" id="page-loader" aria-hidden="true">
+            <div class="loader-box" role="status" aria-live="polite">
+                <p>Carregando...</p>
+            </div>
+        </div>
+
+        <input
+            type="checkbox"
+            id="menu-toggle"
+            class="menu-checkbox"
+            aria-hidden="true"
+        />
+        <input
+            type="checkbox"
+            id="theme-toggle"
+            class="theme-checkbox"
+            aria-hidden="true"
+        />
+
+        <div class="container">
+            <header>
+                <div class="header-top">
+                    <a class="brand" href="#home">
+                        <img
+                            src="assets/images/cte-icon-w.png"
+                            alt="Logo CTE"
+                        />
+                        <div>
+                            <strong>Blog do CTE</strong>
+                            <small>Centro Tecnológico Eduvale</small>
+                        </div>
+                    </a>
+
+                    <div class="header-tools">
+                        <label
+                            for="theme-toggle"
+                            class="theme-button"
+                            aria-label="Alternar tema"
+                        >
+                            <span class="theme-icon sun"
+                                ><i class="fas fa-sun"></i
+                            ></span>
+                            <span class="theme-icon moon"
+                                ><i class="fas fa-moon"></i
+                            ></span>
+                        </label>
+                        <label
+                            for="menu-toggle"
+                            class="hamburger"
+                            aria-label="Abrir menu"
+                        >
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </label>
+                    </div>
+                </div>
+
+                <nav aria-label="Navegação principal">
+                    <ul class="nav-list">
+                        <li>
+                            <a href="#home" class="nav-link active">Home</a>
+                        </li>
+                        <li>
+                            <a href="artigos.html" class="nav-link">Artigos</a>
+                        </li>
+                        <li>
+                            <a href="eventos.html" class="nav-link">Eventos</a>
+                        </li>
+                        <li>
+                            <a href="#sobre" class="nav-link">Sobre</a>
+                        </li>
+                        <li>
+                            <a href="#estrutura" class="nav-link"
+                                >Nossa Estrutura</a
+                            >
+                        </li>
+                        <li>
+                            <a href="professores.html" class="nav-link"
+                                >Professores</a
+                            >
+                        </li>
+                        <li>
+                            <a href="projetos.html" class="nav-link"
+                                >Projetos</a
+                            >
+                        </li>
+                        <li>
+                            <a href="galeria.html" class="nav-link">Galeria</a>
+                        </li>
+                        <li>
+                            <a href="vestibular.html" class="nav-link"
+                                >Vestibular</a
+                            >
+                        </li>
+                        <li>
+                            <a href="#contato" class="nav-link">Contato</a>
+                        </li>
+                    </ul>
+                </nav>
+            </header>
+
+            <main>
+                <section class="hero-section" id="home">
+                    <div class="hero-logo">
+                        <img src="assets/images/cte-full.png" alt="Logo CTE" />
+                    </div>
+                    <div class="hero-grid">
+                        <div class="hero-copy">
+                            <span class="badge">Blog oficial do curso</span>
+                            <h1>
+                                ADS em ação: tecnologia, projetos e carreira
+                                para o futuro.
+                            </h1>
+                            <p>
+                                O portal institucional do curso de Análise e
+                                Desenvolvimento de Sistemas foi criado para
+                                divulgar o trabalho dos alunos, a estrutura do
+                                curso e os próximos passos do vestibular.
+                            </p>
+                            <div class="hero-actions">
+                                <a
+                                    href="vestibular.html"
+                                    class="btn btn-primary"
+                                    >Inscreva-se no vestibular</a
+                                >
+                                <a href="artigos.html" class="btn btn-secondary"
+                                    >Ver artigos recentes
+                                    <i class="fas fa-arrow-right"></i
+                                ></a>
+                            </div>
+                            <!-- <div class="hero-meta">
+                                <div>
+                                    <i class="fas fa-chalkboard-user"></i>
+                                    <span>Aulas práticas e dinâmicas</span>
+                                </div>
+                                <div>
+                                    <i class="fas fa-mobile-screen-button"></i>
+                                    <span
+                                        >Design responsivo e mobile-ready</span
+                                    >
+                                </div>
+                            </div> -->
+                        </div>
+
+                        <aside class="hero-panel" aria-label="Avisos">
+                            <div class="panel-label">Avisos</div>
+                            <div class="panel-card">
+                                <p>
+                                    <strong>Prazo final:</strong> Lorem ipsum
+                                    dolor sit amet, consectetur adipiscing elit.
+                                    Mauris convallis enim nisl, nec dapibus
+                                    metus ornare in. In quis ipsum nec dolor
+                                    ultricies ultricies.
+                                </p>
+                            </div>
+                            <div class="panel-card">
+                                <p>
+                                    <strong>Workshop:</strong> Lorem ipsum dolor
+                                    sit amet, consectetur adipiscing elit.
+                                    Phasellus at orci ac quam pellentesque
+                                    luctus. Donec et sodales lectus. Praesent
+                                    sit amet mauris a.
+                                </p>
+                            </div>
+                        </aside>
+                    </div>
+                </section>
+
+                <section class="feature-section">
+                    <div class="feature-card">
+                        <i class="fas fa-newspaper"></i>
+                        <h3>Notícias do curso</h3>
+                        <p>
+                            Atualizações, eventos e conteúdo produzido pelos
+                            alunos.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                        <h3>Professores especialistas</h3>
+                        <p>
+                            Docentes com experiência em TI, banco de dados,
+                            desenvolvimento ágil e entre outros.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <i class="fas fa-code"></i>
+                        <h3>Projetos reais</h3>
+                        <p>
+                            Soluções acadêmicas construídas com HTML5, CSS3,
+                            JavaScript, APIs, MySQL, Angular, Kotlin e várias
+                            outras tecnologias.
+                        </p>
+                    </div>
+                </section>
+
+                <section class="section-block">
+                    <div class="section-header">
+                        <span class="section-label">Artigos</span>
+                        <h2>Últimas publicações do nosso blog</h2>
+                    </div>
+                    <div class="cards-grid">
+                        <article class="card">
+                            <div class="card-tag">Tecnologia</div>
+                            <h3>Como aprender programação com propósito</h3>
+                            <p>
+                                Rotinas, projetos e ferramentas que ajudam a
+                                transformar estudo em prática rápida.
+                            </p>
+                            <a href="artigo-exemplo.html" class="card-link"
+                                >Ler mais <i class="fas fa-arrow-right"></i
+                            ></a>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-tag">Carreira</div>
+                            <h3>
+                                Portfólio ADS: o que apresentar em entrevistas
+                            </h3>
+                            <p>
+                                Dicas para montar portfólio técnico, destacar
+                                projetos e mostrar resultados reais.
+                            </p>
+                            <a href="artigo-exemplo.html" class="card-link"
+                                >Ler mais <i class="fas fa-arrow-right"></i
+                            ></a>
+                        </article>
+
+                        <article class="card">
+                            <div class="card-tag">Eventos</div>
+                            <h3>Workshop: PWA e APIs</h3>
+                            <p>
+                                Oficina prática sobre Progressive Web Apps e
+                                consumo de APIs.
+                            </p>
+                            <a href="evento-exemplo.html" class="card-link"
+                                >Ver evento
+                                <i class="fa-solid fa-arrow-right"></i
+                            ></a>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="section-block" id="sobre">
+                    <div class="section-header">
+                        <span class="section-label">Sobre o curso</span>
+                        <h2>
+                            Por que escolher Análise e Desenvolvimento de
+                            Sistemas?
+                        </h2>
+                    </div>
+                    <div class="about-grid">
+                        <div>
+                            <p>
+                                O curso de ADS prepara profissionais
+                                especializados em analisar, projetar, documentar
+                                e manter sistemas de informação
+                                computadorizados. Através de metodologias
+                                modernas, o estudante aprende a diagnosticar
+                                problemas complexos e a estruturar redes e
+                                softwares robustos que atendem às demandas reais
+                                de grandes empresas.
+                            </p>
+                            <ul class="checklist">
+                                <li>
+                                    <i class="fas fa-check"></i>Visão
+                                    estratégica de projetos: Capacidade de
+                                    planejar e gerenciar todo o ciclo de vida de
+                                    um sistema de informação de ponta a ponta.
+                                </li>
+
+                                <li>
+                                    <i class="fas fa-check"></i>Prática com
+                                    metodologias ágeis: Desenvolvimento de
+                                    projetos utilizando as práticas de gestão e
+                                    organização mais exigidas pelas empresas de
+                                    TI.
+                                </li>
+
+                                <li>
+                                    <i class="fas fa-check"></i>Diagnóstico
+                                    assertivo de problemas: Habilidade para
+                                    analisar sistemas em funcionamento e
+                                    implementar melhorias e correções rápidas.
+                                </li>
+
+                                <li>
+                                    <i class="fas fa-check"></i>Construção de
+                                    sistemas em rede: Criação e manutenção de
+                                    plataformas integradas, locais ou em nuvem,
+                                    com total segurança de dados.
+                                </li>
+
+                                <li>
+                                    <i class="fas fa-check"></i>Carreira
+                                    versátil e dinâmica: Amplo leque de atuação,
+                                    permitindo escolher entre desenvolvimento,
+                                    análise de dados, segurança, gestão ou
+                                    diversas outras.
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="about-stats">
+                            <div>
+                                <strong>+21 anos</strong
+                                ><span>de tradição no mercado</span>
+                            </div>
+
+                            <div>
+                                <strong>10+</strong
+                                ><span>professores capacitados</span>
+                            </div>
+
+                            <div>
+                                <strong>100%</strong
+                                ><span>conteúdo acessível e responsivo</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="section-block" id="estrutura">
+                    <div class="section-header">
+                        <span class="section-label">Nossa estrutura</span>
+                        <h2>Ambientes construídos pensando em você</h2>
+                    </div>
+                    <div class="structure-grid">
+                        <article class="structure-card">
+                            <i class="fas fa-snowflake"></i>
+                            <h3>Salas climatizadas</h3>
+                            <p>
+                                Todas nossas salas possuem ar condicionados
+                                higienizados periodicamente para manter um
+                                ambiente agradável e confortável aos nossos
+                                alunos e professores durante todas as aulas.
+                            </p>
+                        </article>
+
+                        <article class="structure-card">
+                            <i class="fas fa-network-wired"></i>
+                            <h3>Internet dedicada</h3>
+                            <p>
+                                Todo o espaço é equipado com access points
+                                Ubiquiti UniFi com link de internet dedicado
+                                para suportar a alta demanda durante as aulas.
+                            </p>
+                        </article>
+
+                        <article class="structure-card">
+                            <i class="fas fa-utensils"></i>
+                            <h3>Área de alimentação</h3>
+                            <p>
+                                Afim de manter a praticidade de nossos alunos
+                                durante os intervalos, possuimos uma área de
+                                alimentação equipada com microondas, geladeira,
+                                fogão, pia, panelas e utensílios como garfos,
+                                facas e pratos.
+                            </p>
+                        </article>
+
+                        <article class="structure-card">
+                            <i class="fas fa-users-rectangle"></i>
+                            <h3>Espaços colaborativos</h3>
+                            <p>
+                                Mesas espalhadas em todo o espaço afim de
+                                auxiliar e estimular nossos alunos quando fora
+                                da sala de aula o estudo, a colaboratividade e a
+                                sociabilização.
+                            </p>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="section-block">
+                    <div class="section-header">
+                        <span class="section-label">Professores</span>
+                        <h2>
+                            Equipe docente pronta para orientar sua carreira
+                        </h2>
+                    </div>
+                    <div class="teacher-grid">
+                        <article class="teacher-card">
+                            <div class="teacher-avatar">
+                                <i class="fas fa-globe"></i>
+                            </div>
+                            <h3>Prof. Diego Augusto de Campos Moraes</h3>
+                            <p>Aplicações web I</p>
+                            <a href="professor-diego.html" class="card-link"
+                                >Ler mais <i class="fas fa-arrow-right"></i
+                            ></a>
+                        </article>
+
+                        <article class="teacher-card">
+                            <div class="teacher-avatar">
+                                <i class="fas fa-info"></i>
+                            </div>
+                            <h3>Prof. Fernando Antunes Ferreira</h3>
+                            <p>Introdução a sistemas de informação</p>
+                            <a href="professor-fernando.html" class="card-link"
+                                >Ler mais <i class="fas fa-arrow-right"></i
+                            ></a>
+                        </article>
+
+                        <article class="teacher-card see-more">
+                            <a href="professores.html" class="card-link">
+                                <h3>
+                                    Ver todos os professores
+                                    <i class="fas fa-arrow-right"></i>
+                                </h3>
+                            </a>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="section-block">
+                    <div class="section-header">
+                        <span class="section-label">Projetos</span>
+                        <h2>O que nossa turma está construindo</h2>
+                    </div>
+                    <div class="projects-grid">
+                        <article class="project-card">
+                            <h3>Lorem Ipsum</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet, consectetur
+                                adipiscing elit. Aenean feugiat lorem tellus, a
+                                ultrices quam consequat quis. Nullam in feugiat
+                                lectus. Etiam non mattis.
+                            </p>
+                            <span class="project-label">Front-end</span>
+                        </article>
+
+                        <article class="project-card">
+                            <h3>Lorem Ipsum</h3>
+                            <p>
+                                Lorem ipsum dolor sit amet, consectetur
+                                adipiscing elit. Donec dapibus imperdiet erat
+                                vel molestie. Morbi placerat suscipit nisi.
+                                Donec eu lacus nisl. Donec laoreet.
+                            </p>
+                            <span class="project-label">Back-end</span>
+                        </article>
+
+                        <article class="project-card see-more">
+                            <a href="projetos.html" class="card-link">
+                                <h3>
+                                    Ver todos os projetos
+                                    <i class="fas fa-arrow-right"></i>
+                                </h3>
+                            </a>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="section-block contact-section" id="contato">
+                    <div class="section-header">
+                        <span class="section-label">Contato</span>
+                        <h2>Fale com a coordenação do curso</h2>
+                    </div>
+                    <div class="contact-grid">
+                        <div class="contact-card">
+                            <h3>Localização</h3>
+                            <p>
+                                <i class="fas fa-location-dot"></i>
+                                <span
+                                    >CTE
+                                    <br />
+                                    <a
+                                        href="https://maps.app.goo.gl/meG7YVRYoUEFt5N88"
+                                        target="_blank"
+                                        >R. Goiás, 1121 - Centro, Avaré - SP</a
+                                    >
+                                </span>
+                            </p>
+
+                            <p>
+                                <i class="fas fa-location-dot"></i>
+                                <span
+                                    >Câmpus Eduvale
+                                    <br />
+                                    <a
+                                        href="https://maps.app.goo.gl/AmMUj56HGgb96cBS6"
+                                        target="_blank"
+                                        >Av. Pref. Misael Eufrásio Leal, 347 -
+                                        Centro, Avaré - SP</a
+                                    >
+                                </span>
+                            </p>
+                        </div>
+                        <div class="contact-card">
+                            <h3>Contato</h3>
+                            <p>
+                                <i class="fas fa-phone"></i>
+                                <a href="tel:+551437338585">(14) 3733-8585</a>
+                            </p>
+
+                            <p>
+                                <i class="fas fa-phone"></i>
+                                <a href="tel:+551437338383">(14) 3733-8383</a>
+                            </p>
+
+                            <p>
+                                <i class="fas fa-mobile-screen"></i>
+                                <a href="tel:+5514996238383"
+                                    >(14) 9 9623-8383</a
+                                >
+                            </p>
+
+                            <p>
+                                <i class="fas fa-mobile-screen"></i>
+                                <a href="tel:+5514991713597"
+                                    >(14) 9 9171-3597</a
+                                >
+                            </p>
+
+                            <p>
+                                <i class="fas fa-envelope"></i>
+                                <a href="mailto:tecnologia@eduvaleavare.com.br"
+                                    >tecnologia@eduvaleavare.com.br</a
+                                >
+                            </p>
+                        </div>
+                        <form class="contact-form" action="#" method="post">
+                            <label for="fullname">Nome completo</label>
+                            <input
+                                type="text"
+                                id="fullname"
+                                name="fullname"
+                                placeholder="Seu nome"
+                                required
+                            />
+                            <label for="email">E-mail</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="seu@email.com"
+                                required
+                            />
+                            <label for="message">Mensagem</label>
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="5"
+                                placeholder="Como podemos ajudar?"
+                                required
+                            ></textarea>
+                            <button type="submit" class="btn btn-secondary">
+                                Enviar mensagem
+                            </button>
+                        </form>
+                    </div>
+                </section>
+            </main>
+
+            <footer>
+                <div class="footer-container">
+                    <div class="footer-brand">
+                        <a href="#home"
+                            ><img
+                                src="assets/images/cte-full.png"
+                                alt="Logo CTE"
+                        /></a>
+                    </div>
+
+                    <div class="footer-links">
+                        <a href="#sobre">Sobre</a>
+                        <a href="#contato">Contato</a>
+                        <a href="vestibular.html">Vestibular</a>
+                    </div>
+                </div>
+
+                <div class="footer-copy">
+                    <p>
+                        © 2026 CTE
+                        <br /><br />
+                        Orgulhosamente desenvolvido por
+                        <a
+                            href="https://www.linkedin.com/in/brayan-guimaraes"
+                            target="_blank"
+                            >Brayan Guimarães dos Santos</a
+                        >, Matheus Augusto Lemes de Carvalho, Gustavo Gomes
+                        Fogaça, Mariany Gardin e Bruno Balestero Ponce.
+                    </p>
+                </div>
+            </footer>
+        </div>
+
+        <script src="assets/scripts/app.js"></script>
+        <script>
+            const navLinks = document.querySelectorAll('.nav-link');
+            const sections = document.querySelectorAll('main section[id]');
+
+            function setActiveLink(id) {
+                navLinks.forEach((link) => {
+                    link.classList.toggle(
+                        'active',
+                        link.getAttribute('href') === `#${id}`,
+                    );
+                });
+            }
+
+            const observer = new IntersectionObserver(
+                (entries) => {
+                    entries.forEach((entry) => {
+                        if (entry.isIntersecting) {
+                            setActiveLink(entry.target.id);
+                        }
+                    });
+                },
+                { rootMargin: '-30% 0px -55% 0px', threshold: 0 },
+            );
+
+            sections.forEach((section) => observer.observe(section));
+
+            navLinks.forEach((link) => {
+                link.addEventListener('click', () => {
+                    document.getElementById('menu-toggle').checked = false;
+                });
+            });
+        </script>
+    </body>
+</html>

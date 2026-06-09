@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Professores - Centro Tecnológico Eduvale // CTE</title>
+        <link rel="icon" type="image/x-icon" href="favicon.ico" />
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="assets/images/favicon-32x32.png"
+        />
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="assets/images/favicon-16x16.png"
+        />
+        <link rel="manifest" href="manifest.json" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Ubuntu:wght@400;500;700&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="assets/styles/normalize.css" />
+        <link rel="stylesheet" href="assets/styles/app.css" />
+        <link
+            rel="stylesheet"
+            href="assets/fontawesome-free-7.2.0-web/css/all.min.css"
+        />
+    </head>
+    <body>
+        <div class="page-loader" id="page-loader" aria-hidden="true">
+            <div class="loader-box" role="status" aria-live="polite">
+                <p>Carregando...</p>
+            </div>
+        </div>
+
+        <input
+            type="checkbox"
+            id="menu-toggle"
+            class="menu-checkbox"
+            aria-hidden="true"
+        />
+        <input
+            type="checkbox"
+            id="theme-toggle"
+            class="theme-checkbox"
+            aria-hidden="true"
+        />
+
+        <div class="container">
+            <header>
+                <div class="header-top">
+                    <a class="brand" href="#">
+                        <img
+                            src="assets/images/cte-icon-w.png"
+                            alt="Logo CTE"
+                        />
+                        <div>
+                            <strong>Blog do CTE</strong>
+                            <small>Centro Tecnológico Eduvale</small>
+                        </div>
+                    </a>
+
+                    <div class="header-tools">
+                        <label
+                            for="theme-toggle"
+                            class="theme-button"
+                            aria-label="Alternar tema"
+                        >
+                            <span class="theme-icon sun"
+                                ><i class="fas fa-sun"></i
+                            ></span>
+                            <span class="theme-icon moon"
+                                ><i class="fas fa-moon"></i
+                            ></span>
+                        </label>
+                        <label
+                            for="menu-toggle"
+                            class="hamburger"
+                            aria-label="Abrir menu"
+                        >
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </label>
+                    </div>
+                </div>
+
+                <nav aria-label="Navegação principal">
+                    <ul class="nav-list">
+                        <li>
+                            <a href="index.html" class="nav-link">Home</a>
+                        </li>
+                        <li>
+                            <a href="artigos.html" class="nav-link">Artigos</a>
+                        </li>
+                        <li>
+                            <a href="eventos.html" class="nav-link">Eventos</a>
+                        </li>
+                        <li>
+                            <a href="index.html#sobre" class="nav-link"
+                                >Sobre</a
+                            >
+                        </li>
+                        <li>
+                            <a href="index.html#estrutura" class="nav-link"
+                                >Nossa Estrutura</a
+                            >
+                        </li>
+                        <li>
+                            <a href="#" class="nav-link active">Professores</a>
+                        </li>
+                        <li>
+                            <a href="projetos.html" class="nav-link"
+                                >Projetos</a
+                            >
+                        </li>
+                        <li>
+                            <a href="galeria.html" class="nav-link">Galeria</a>
+                        </li>
+                        <li>
+                            <a href="vestibular.html" class="nav-link"
+                                >Vestibular</a
+                            >
+                        </li>
+                        <li>
+                            <a href="index.html#contato" class="nav-link"
+                                >Contato</a
+                            >
+                        </li>
+                    </ul>
+                </nav>
+            </header>
+
+            <main>
+                <section class="hero-section">
+                    <div class="hero-logo">
+                        <img src="assets/images/cte-full.png" alt="Logo CTE" />
+                    </div>
+                </section>
+
+                <section class="section-block">
+                    <div class="section-header">
+                        <span class="section-label">Professores</span>
+                        <h2>Sobre a equipe docente</h2>
+                    </div>
+
+                    <div class="teacher-grid">
+                        <article class="teacher-card">
+                            <div class="teacher-avatar">
+                                <i class="fas fa-globe"></i>
+                            </div>
+                            <h3>Prof. Diego Augusto de Campos Moraes</h3>
+                            <p>Aplicações web I</p>
+                            <a href="professor-diego.html" class="card-link"
+                                >Ler mais <i class="fas fa-arrow-right"></i
+                            ></a>
+                        </article>
+
+                        <article class="teacher-card">
+                            <div class="teacher-avatar">
+                                <i class="fas fa-info"></i>
+                            </div>
+                            <h3>Prof. Fernando Antunes Ferreira</h3>
+                            <p>Introdução a sistemas de informação</p>
+                            <a href="professor-fernando.html" class="card-link"
+                                >Ler mais <i class="fas fa-arrow-right"></i
+                            ></a>
+                        </article>
+
+                        <article class="teacher-card">
+                            <div class="teacher-avatar">
+                                <i class="fas fa-computer"></i>
+                            </div>
+                            <h3>Prof. José Rafael Franco</h3>
+                            <p>Arquitetura e organização de computadores</p>
+                            <a href="professor-jose.html" class="card-link"
+                                >Ler mais <i class="fas fa-arrow-right"></i
+                            ></a>
+                        </article>
+
+                        <article class="teacher-card">
+                            <div class="teacher-avatar">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <h3>Prof. Luis Alexandre de Oliveira</h3>
+                            <p>Fundamentos e modelagem de banco de dados</p>
+                            <a href="professor-luis.html" class="card-link"
+                                >Ler mais <i class="fas fa-arrow-right"></i
+                            ></a>
+                        </article>
+
+                        <article class="teacher-card">
+                            <div class="teacher-avatar">
+                                <i class="fas fa-not-equal"></i>
+                            </div>
+                            <h3>Prof. Ricardo Martins</h3>
+                            <p>Matemática aplicada</p>
+                            <a href="professor-ricardo.html" class="card-link"
+                                >Ler mais <i class="fas fa-arrow-right"></i
+                            ></a>
+                        </article>
+                    </div>
+                </section>
+            </main>
+
+            <footer>
+                <div class="footer-container">
+                    <div class="footer-brand">
+                        <a href="#"
+                            ><img
+                                src="assets/images/cte-full.png"
+                                alt="Logo CTE"
+                        /></a>
+                    </div>
+                    <div class="footer-links">
+                        <a href="index.html#sobre">Sobre</a>
+                        <a href="index.html#contato">Contato</a>
+                        <a href="vestibular.html">Vestibular</a>
+                    </div>
+                </div>
+
+                <div class="footer-copy">
+                    <p>
+                        © 2026 CTE
+                        <br /><br />
+                        Orgulhosamente desenvolvido por
+                        <a
+                            href="https://www.linkedin.com/in/brayan-guimaraes"
+                            target="_blank"
+                            >Brayan Guimarães dos Santos</a
+                        >, Matheus Augusto Lemes de Carvalho, Gustavo Gomes
+                        Fogaça, Mariany Gardin e Bruno Balestero Ponce.
+                    </p>
+                </div>
+            </footer>
+        </div>
+
+        <script src="assets/scripts/app.js"></script>
+    </body>
+</html>
